@@ -1,7 +1,7 @@
 url: https://vaultwarden.dustbowl.games/alive
-status: up
-code: 200
-responseTime: 140
-lastUpdated: 2026-12-17T02:55:56.699Z
+status: down
+code: 530
+responseTime: 103
+lastUpdated: 2026-12-18T01:47:06.477Z
 startTime: 2026-11-07T22:23:21.494Z
 generator: Upptime <https://github.com/upptime/upptime>
