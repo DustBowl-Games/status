@@ -5,20 +5,19 @@
     "icon": "https://assets.dustbowl.games/cms/web-assets/favicon-32.png",
     "slug": "dust-bowl-games-public-web",
     "status": "up",
-    "uptime": "99.10%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "98.82%",
-    "uptimeYear": "99.10%",
+    "uptime": "99.11%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "98.83%",
+    "uptimeYear": "99.11%",
     "time": 306,
-    "timeDay": 278,
+    "timeDay": 231,
     "timeWeek": 293,
     "timeMonth": 289,
     "timeYear": 306,
     "dailyMinutesDown": {
       "2026-11-25": 62,
-      "2026-11-24": 452,
-      "2026-12-18": 5
+      "2026-11-24": 452
     }
   },
   {
@@ -27,19 +26,17 @@
     "icon": "https://assets.dustbowl.games/cms/web-assets/favicon-32.png",
     "slug": "cloudflare-tunnel-and-edge-gateway-db-rke2-lan",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.67%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 359,
-    "timeDay": 188,
+    "timeDay": 213,
     "timeWeek": 290,
     "timeMonth": 316,
     "timeYear": 359,
-    "dailyMinutesDown": {
-      "2026-12-18": 5
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Vaultwarden (Encrypted Password Vault)",
@@ -47,19 +44,17 @@
     "icon": "https://vaultwarden.dustbowl.games/images/icon.png",
     "slug": "vaultwarden-encrypted-password-vault",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.68%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 199,
-    "timeDay": 186,
+    "timeDay": 167,
     "timeWeek": 164,
     "timeMonth": 183,
     "timeYear": 199,
-    "dailyMinutesDown": {
-      "2026-12-18": 5
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Knowledgebase & Support Docs",
@@ -67,20 +62,19 @@
     "icon": "https://assets.dustbowl.games/cms/web-assets/favicon-32.png",
     "slug": "knowledgebase-and-support-docs",
     "status": "up",
-    "uptime": "99.10%",
-    "uptimeDay": "99.69%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "98.82%",
-    "uptimeYear": "99.10%",
+    "uptime": "99.11%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "98.83%",
+    "uptimeYear": "99.11%",
     "time": 238,
-    "timeDay": 146,
+    "timeDay": 108,
     "timeWeek": 182,
     "timeMonth": 251,
     "timeYear": 238,
     "dailyMinutesDown": {
       "2026-11-25": 62,
-      "2026-11-24": 452,
-      "2026-12-18": 4
+      "2026-11-24": 452
     }
   }
 ]
