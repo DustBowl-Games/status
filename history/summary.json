@@ -4,20 +4,21 @@
     "url": "https://dustbowl.games",
     "icon": "https://assets.dustbowl.games/cms/web-assets/favicon-32.png",
     "slug": "dust-bowl-games-public-web",
-    "status": "up",
+    "status": "down",
     "uptime": "99.18%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.83%",
+    "uptimeDay": "99.85%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "98.82%",
     "uptimeYear": "99.18%",
     "time": 307,
-    "timeDay": 235,
-    "timeWeek": 293,
-    "timeMonth": 293,
+    "timeDay": 275,
+    "timeWeek": 295,
+    "timeMonth": 288,
     "timeYear": 307,
     "dailyMinutesDown": {
       "2026-11-25": 62,
-      "2026-11-24": 452
+      "2026-11-24": 452,
+      "2026-12-21": 2
     }
   },
   {
@@ -25,18 +26,20 @@
     "url": "https://vaultwarden.dustbowl.games/alive",
     "icon": "https://assets.dustbowl.games/cms/web-assets/favicon-32.png",
     "slug": "cloudflare-tunnel-and-edge-gateway-db-rke2-lan",
-    "status": "up",
+    "status": "degraded",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 363,
-    "timeDay": 432,
-    "timeWeek": 302,
-    "timeMonth": 325,
-    "timeYear": 363,
-    "dailyMinutesDown": {}
+    "time": 1014,
+    "timeDay": 15381,
+    "timeWeek": 3304,
+    "timeMonth": 1476,
+    "timeYear": 1014,
+    "dailyMinutesDown": {
+      "2026-12-21": 0
+    }
   },
   {
     "name": "Vaultwarden (Encrypted Password Vault)",
@@ -52,7 +55,7 @@
     "time": 204,
     "timeDay": 353,
     "timeWeek": 206,
-    "timeMonth": 184,
+    "timeMonth": 181,
     "timeYear": 204,
     "dailyMinutesDown": {}
   },
@@ -61,20 +64,21 @@
     "url": "https://dustbowl.games/kb",
     "icon": "https://assets.dustbowl.games/cms/web-assets/favicon-32.png",
     "slug": "knowledgebase-and-support-docs",
-    "status": "up",
-    "uptime": "99.17%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "99.18%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.83%",
-    "uptimeYear": "99.17%",
-    "time": 238,
-    "timeDay": 204,
-    "timeWeek": 189,
-    "timeMonth": 222,
-    "timeYear": 238,
+    "uptimeYear": "99.18%",
+    "time": 236,
+    "timeDay": 184,
+    "timeWeek": 187,
+    "timeMonth": 223,
+    "timeYear": 236,
     "dailyMinutesDown": {
       "2026-11-25": 62,
-      "2026-11-24": 452
+      "2026-11-24": 452,
+      "2026-12-21": 0
     }
   }
 ]
